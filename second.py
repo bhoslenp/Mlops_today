@@ -1,1 +1,2 @@
-b = "heloo Nims"
+b = "hello Nims"
+c = C + b
